@@ -1,0 +1,1 @@
+// User function Template for C\nchar* reverseString(char* s) {\n    int left = 0;\n    int right = strlen(s) - 1;\n    \n    while (left < right) {\n        char temp = s[left];\n        s[left] = s[right];\n        s[right] = temp;\n        left++;\n        right--;\n    }\n    \n    return s;\n}\n
